@@ -15,3 +15,16 @@
 | 13                 | testCheckInventory     | After adding, in the inventory should be increases.                       |  6  |
 | 14                 | testPurchaseBeverage1  | Test that The user selects a beverage and inserts an amount of money.     |  7  |
 | 15                 | testPpurchaseBeverage2 | After user buy a beverage and inventory should decrease.                  |  7  |
+| 16                 | testSetchocolate       | Test sets the negative number of chocolate units in the inventory.        |     |
+| 17                 | testAddchocolate1      | Test add not the number of chocolate units in the inventory.              |     |
+| 18                 | testAddchocolate2      | Test add the number less than 0 of chocolate units in the inventory.      |     |
+| 19                 | testSetcoffee          | Test sets the negative number of coffee units in the inventory.           |     |
+| 20                 | testAddcoffee1         | Test add not the number of coffee units in the inventory.                 |     |
+| 21                 | testAddcoffee2         | Test add the number less than 0 of coffee units in the inventory.         |     |
+| 22                 | testSetmilk            | Test sets the negative number of milk units in the inventory.             |     |
+| 23                 | testAddmilk            | Test add not the number of milk units in the inventory.                   |     |
+| 24                 | testSetsugar1          | Test sets the negative number of sugar units in the inventory.            |     |
+| 25                 | testSetsugar2          | Test add not the number of sugar units in the inventory.                  |     |
+| 26                 | testEnoughingredients1 | Test if there are enough coffee ingredients to make.                      |     |
+| 27                 | testEnoughingredients2 | Test if there are enough milk ingredients to make.                        |     |
+| 28                 | testEnoughingredients3 | Test if there are enough sugar ingredients to make.                       |     |
