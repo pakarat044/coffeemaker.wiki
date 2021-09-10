@@ -28,3 +28,5 @@
 | 26                 | testEnoughingredients1 | Test if there are enough coffee ingredients to make.                      |     |
 | 27                 | testEnoughingredients2 | Test if there are enough milk ingredients to make.                        |     |
 | 28                 | testEnoughingredients3 | Test if there are enough sugar ingredients to make.                       |     |
+| 29        | testMockPurchaseBeverage1 | Test that The user selects a beverage and inserts an amount of money with mock. |     |
+| 30        | testMockPurchaseBeverage2 | After user buy a beverage and inventory should decrease with mock.              |     |
